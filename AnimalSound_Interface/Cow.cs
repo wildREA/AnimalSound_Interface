@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace AnimalSound_Interface
+{
+    internal class Cow : IAnimal
+    {
+        public string MakeSound()
+        {
+            return "Moo";
+        }
+    }
+}
